@@ -384,8 +384,8 @@ export const en: TranslationKey<typeof pl> = {
       vatGroupMemberRecipient: 'VAT group member – recipient',
     },
   },
-  noData: 'ExampleText',
-  generatorName: 'ExampleText',
+  noData: 'No data',
+  generatorName: ' ksef-pdf-generator',
   invoice: {
     additionalInformation: {
       additionalDescription: 'Additional description',

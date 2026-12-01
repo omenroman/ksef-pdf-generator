@@ -384,6 +384,8 @@ export const en: TranslationKey<typeof pl> = {
       vatGroupMemberRecipient: 'VAT group member – recipient',
     },
   },
+  noData: 'ExampleText',
+  generatorName: 'ExampleText',
   invoice: {
     additionalInformation: {
       additionalDescription: 'Additional description',
